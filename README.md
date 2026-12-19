@@ -27,7 +27,7 @@ AI를 실제 업무에 붙여 현장에서 돌아가는 서비스로 만듭니�
       <img src="https://qowlgur121.github.io/img/gh_sales.png" alt="실제 주문 목록 화면">
       <br><br>
       <b>판매 운영 에이전트</b> &nbsp;<sub>개인 &nbsp; 2026.09 ~ 10</sub>
-      <p>판매자 40곳이 넘는 시장에 가장 늦게 혼자 들어갔습니다. 가격과 광고 실험은 AI 에이전트에게 맡기고 돈이 나가는 발주와 발송은 정해진 코드만 하도록 나눴습니다. 첫날 20건이던 주문이 6일째 하루 <b>1,378건</b>이 됐습니다.</p>
+      <p>판매자 40곳이 넘는 시장에 가장 늦게 혼자 들어갔습니다. 가격과 광고 실험은 AI 에이전트에게 맡기고 돈이 나가는 발주와 발송은 정해진 코드만 하도록 나눴습니다. 첫날 20건이던 주문을 6일째 하루 <b>1,378건</b>까지 키웠고 그날 추적한 경쟁 상품 판매의 70% 이상을 가져왔습니다.</p>
       <sub><a href="https://github.com/qowlgur121/order-fulfillment-guard">핵심 로직 공개 예제</a> &nbsp; Python &nbsp; SQLite &nbsp; systemd</sub>
     </td>
     <td width="50%" valign="top">
